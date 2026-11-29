@@ -260,6 +260,15 @@ figure.fig figcaption b { color: var(--ink); font-weight: 500; }
   font-family: var(--mono); font-size: 12px; display: inline-block; margin-top: 1.4em;
 }
 
+/* ---------------- honours ---------------- */
+.honors { list-style: none; margin: 0 0 12vh; padding: 0; }
+.honors li { display: grid; grid-template-columns: 9ch var(--col); gap: 2ch; margin: 0 0 7vh; align-items: baseline; }
+.honors li:nth-child(3n+2) { margin-left: 12%; }
+.honors li:nth-child(3n) { margin-left: 30%; }
+.honors .when { font-family: var(--mono); font-size: 12px; color: var(--mute); }
+.honors .what { font-size: 1.2em; line-height: 1.3; }
+.honors .where { display: block; font-family: var(--mono); font-size: 12px; color: var(--mute); margin-top: .45em; line-height: 1.6; }
+
 /* ---------------- end-of-document footer ---------------- */
 .eod {
   font-family: var(--mono); font-size: 12px; color: var(--mute);
@@ -286,6 +295,7 @@ h1.title .amp { font-style: italic; font-size: .82em; margin: 0 .04em; }
   .col, .col.c, .col.r, .col.l2, .col.r2 { margin-left: 0; }
   .col.r, .col.r2 { margin-left: auto; margin-right: 0; }
   .col.wide { width: 100%; }
+  .honors li, .honors li:nth-child(3n+2), .honors li:nth-child(3n) { margin-left: 0; grid-template-columns: 1fr; gap: .3em; }
 }
 @media (max-width: 420px) {
   :root { --col: 100%; }
