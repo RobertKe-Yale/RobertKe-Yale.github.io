@@ -303,6 +303,18 @@ figure.fig figcaption b { color: var(--ink); font-weight: 500; }
 .placard .prize { font-family: var(--mono); font-size: 12px; }
 .placard .open { margin-top: .2em; }
 
+/* ---------------- domus: the frontispiece ---------------- */
+figure.portrait { margin: 0 0 9vh; width: min(300px, 72%); }
+figure.portrait img {
+  display: block; width: 100%; height: auto;
+  filter: grayscale(1) contrast(1.04);
+  transition: filter .6s ease;
+  border: 1px solid var(--ink);
+}
+figure.portrait:hover img { filter: none; }
+figure.portrait figcaption { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; color: var(--mute); margin-top: 8px; }
+@media (hover: none) { figure.portrait img { filter: none; } }
+
 /* ---------------- end-of-document footer ---------------- */
 .eod {
   font-family: var(--mono); font-size: 12px; color: var(--mute);
