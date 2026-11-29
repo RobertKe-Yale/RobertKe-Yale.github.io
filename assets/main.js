@@ -64,6 +64,20 @@
     if (e.key === "[" && i > 0) location.hash = ids[i - 1];
   });
 
+  /* the demo reel plays itself while it is on screen, and rests when it is not */
+  var reels = document.querySelectorAll("video[muted]");
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if ("IntersectionObserver" in window && !still) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting && e.intersectionRatio >= 0.5) { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else if (!v.paused) v.pause();
+      });
+    }, { threshold: [0, 0.5] });
+    reels.forEach(function (v) { io.observe(v); });
+  }
+
   window.addEventListener("hashchange", show);
   show();
   paint();

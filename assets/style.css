@@ -234,8 +234,11 @@ h3.label { margin: 9vh 0 4vh; color: var(--mute); }
   font-weight: 400; font-size: 1.5em; line-height: 1.18;
   margin: 0 0 .7em; max-width: 24em;
 }
-.paper .demo { font-family: var(--mono); font-size: 12px; margin: 0 0 1.2em; }
-.paper .demo a { color: var(--ink); }
+.paper .demo { margin: 0 0 6vh; }
+.paper .demo p { font-family: var(--mono); font-size: 12px; margin: 0 0 1.4em; }
+figure.reel { margin: 0; max-width: 720px; }
+figure.reel video { display: block; width: 100%; height: auto; background: #05070b; border: 1px solid var(--ink); }
+figure.reel figcaption { font-family: var(--mono); font-size: 11px; color: var(--mute); margin-top: 8px; }
 .paper .authors { font-family: var(--mono); font-size: 12px; margin: 0 0 7vh; color: var(--mute); }
 .paper .authors b { color: var(--ink); font-weight: 500; }
 
