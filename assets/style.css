@@ -322,6 +322,13 @@ figure.portrait:hover img { filter: none; }
 figure.portrait figcaption { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; color: var(--mute); margin-top: 8px; }
 @media (hover: none) { figure.portrait img { filter: none; } }
 
+/* ---------------- research interests: cloud left, words right ---------------- */
+.interests { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 0 48px; align-items: center; margin: 0 0 9vh; }
+.interests .col { width: auto; margin: 0; }
+figure.cloud { margin: 0; }
+figure.cloud img { display: block; width: 100%; height: auto; filter: var(--fig-filter); transition: filter .5s ease; }
+figure.cloud:hover img { filter: var(--fig-filter-hover); }
+
 /* ---------------- end-of-document footer ---------------- */
 .eod {
   font-family: var(--mono); font-size: 12px; color: var(--mute);
@@ -351,6 +358,7 @@ h1.title .amp { font-style: italic; font-size: .82em; margin: 0 .04em; }
   .names { grid-template-columns: 1fr; gap: 3.5vh; }
   .names .col:nth-child(2) { padding-top: 0; padding-left: 12%; }
   .names .col:nth-child(3) { padding-top: 0; padding-left: 24%; }
+  .interests { grid-template-columns: 1fr; gap: 4vh; }
   .exhibit { grid-template-columns: 1fr; gap: 22px; }
   .placard { max-width: 22em; }
   .honors li, .honors li:nth-child(3n+2), .honors li:nth-child(3n) { margin-left: 0; grid-template-columns: 1fr; gap: .3em; }
