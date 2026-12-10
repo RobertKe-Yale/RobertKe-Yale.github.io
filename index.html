@@ -208,11 +208,11 @@
   <h2 class="label">Papers&gt;</h2>
 
   <ul class="dir">
-    <li><a href="#biometrika">Biometrika;</a><span class="fill"></span><span class="n">2 file(s) &middot; methods, trials</span></li>
+    <li><a href="#biometrika">Biometrika;</a><span class="fill"></span><span class="n">3 file(s) &middot; methods, trials</span></li>
     <li><a href="#genomica">Genomica;</a><span class="fill"></span><span class="n">2 file(s) &middot; cancer evolution</span></li>
     <li><a href="#scientia-datorum">Scientia datorum.</a><span class="fill"></span><span class="n">2 file(s) &middot; economics, society</span></li>
   </ul>
-  <div class="mono mute" style="font-size:12px">6 file(s) &middot; 2 published &middot; 3 preprint &middot; 1 under review</div>
+  <div class="mono mute" style="font-size:12px">7 file(s) &middot; 2 published &middot; 4 preprint &middot; 1 under review</div>
 </section>
 
 <!-- =========================================================== BIOMETRIKA -->
@@ -258,6 +258,20 @@
       <p><span class="k">Results.</span> LEAD-ONC successfully provided an end-to-end AI infrastructure to process heterogeneous oncology trial publications into computable clinical evidence. LLM-based extraction achieved high accuracy for numbers-at-risk tables extraction and IPD reconstruction. The platform further harmonized heterogeneous patient characteristics across studies and produced analysis-ready datasets for downstream survival analysis and cross-trial evidence synthesis within a unified workflow.</p>
       <p><span class="k">Conclusion.</span> LEAD-ONC demonstrates the feasibility of using multimodal generative AI to transform heterogeneous oncology publications into reusable, machine-interpretable evidence. By integrating semantic extraction, human verification, deterministic analysis, and evidence harmonization within a unified infrastructure, LEAD-ONC enabled automated oncology evidence generation with minimum manual input but reliable, scalable, and professional for multiple types of downstream application.</p>
       <a class="open" href="https://www.lead-onc.org" target="_blank" rel="noopener">&gt; open lead-onc.org</a>
+    </div>
+  </article>
+  <article class="paper">
+    <div class="paper-head"><span class="no">B.03</span><span>preprint</span><span>arXiv:2611.16870 [stat.ME]</span><span>2026</span></div>
+    <h4>TRACE: Target-Trial Relevance Assessment and Compatibility-Guided Evidence Synthesis</h4>
+    <p class="authors">Wei W, <b>Ke L</b>, Tang T, Challa P, Gupta TR, Gong G, Roychoudhury S, Sundar R.</p>
+    <figure class="fig">
+      <a href="assets/fig/biometrika-trace-fig1.svg" target="_blank" rel="noopener"><img src="assets/fig/biometrika-trace-fig1.svg" alt="Figure 1 of TRACE: a network of eleven gastric cancer trials, coloured by region, with dark edges labelled by integrated compatibility score joining the compatible pairs." loading="lazy"></a>
+      <figcaption><b>Fig. 1&gt;</b> Trial compatibility network. Nodes are trials; edge labels give integrated compatibility scores.</figcaption>
+    </figure>
+    <div class="col r abstract">
+      <span class="tag">ABSTRACT&gt;</span>
+      <p>External trial evidence can inform oncology trial design, but broad pooling may produce benchmarks poorly aligned with the planned population. We developed TRACE (Target-Trial Relevance Assessment and Compatibility-Guided Evidence Synthesis), combining eligibility screening, Bayesian compatibility assessment using published baseline characteristics, and hierarchical survival modeling. An integrated compatibility score based on the largest standardized difference in jointly reported characteristics identifies compatible external trials. Their reconstructed control-arm survival data are synthesized using a hierarchical beta-Stacy process to generate a predictive survival benchmark. We evaluated TRACE using eleven randomized phase III trials in first-line HER2-negative advanced gastric/gastroesophageal junction adenocarcinoma. With KEYNOTE-859 as the target, three external trials were selected. TRACE predicted a control-arm median overall survival of 11.8 months (95% posterior predictive interval, 8.9&ndash;15.2), compared with an observed median of 11.8 months (95% confidence interval, 10.9&ndash;12.7). In leave-one-trial-out validation, seven targets had compatible external evidence. Predictive intervals contained the observed median for all seven. In comparison, confidence intervals from Kaplan&ndash;Meier estimates pooling all other trials&rsquo; control arms contained it for five. Mean pointwise curve coverage was 92% for TRACE and 59% for pooled Kaplan&ndash;Meier. For four targets without compatible external evidence, TRACE returned a weakly informative prior predictive benchmark. TRACE provides a transparent approach to selecting relevant external evidence and generating benchmarks for oncology trial planning.</p>
+      <a class="open" href="https://arxiv.org/abs/2611.16870" target="_blank" rel="noopener">&gt; open arXiv:2611.16870</a>
     </div>
   </article>
 </section>
